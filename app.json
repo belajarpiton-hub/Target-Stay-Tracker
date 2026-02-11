@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Aplikasi Catatan Aman Offline",
-    "slug": "aplikasi-catatan-aman-offline",
+    "name": "Target Stay Tracker",
+    "slug": "target-stay-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
+    "scheme": "rork-app",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
@@ -14,15 +14,15 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "app.rork.aplikasi-catatan-aman-offline"
+      "supportsTablet": false,
+      "bundleIdentifier": "app.rork.target-stay-tracker"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.untukbelajariot.aplikasicatatanamanoffline"
+      "package": "app.rork.target_stay_tracker"
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
@@ -33,7 +33,9 @@
         {
           "origin": "https://rork.com/"
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true
@@ -43,7 +45,7 @@
         "origin": "https://rork.com/"
       },
       "eas": {
-        "projectId": "d2cb2a47-89c3-485f-9123-8fe6ff9d5c1e"
+        "projectId": "8ae38084-f449-4d94-a944-a06afb557d1d"
       }
     }
   }
